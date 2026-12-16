@@ -1,0 +1,89 @@
+/*
+ * 全域樣式 - 設定字體和應用程式背景
+ */
+.root {
+    -fx-font-family: "Microsoft JhengHei", "Arial", sans-serif; /* 預設字體：微軟正黑體 (中文)、Arial (英文) */
+    -fx-background-color: #f4f7f9; /* 淺灰色背景 */
+}
+/*
+ * GridPane 容器樣式
+ */
+#mainGrid {
+    /* 圓角邊框 */
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    /* 容器背景色為白色 */
+    -fx-background-color: #ffffff;
+    /* 陰影效果，讓容器看起來浮起來 */
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 5);
+}
+/*
+ * 標題文字樣式 (#titleText 是在 Java 程式中設定的 ID)
+ */
+#titleText {
+    -fx-font-size: 24pt; /* 字體大小 */
+    -fx-font-weight: bold; /* 粗體 */
+    -fx-fill: #1e88e5; /* 藍色字體 */
+    -fx-alignment: center;
+    -fx-text-alignment: center;
+    -fx-padding: 0 0 10px 0; /* 底部間距 */
+}
+/*
+ * 標籤樣式 (統一給 Label 使用的 class)
+ */
+.label-default {
+    -fx-font-size: 12pt;
+    -fx-text-fill: #333333; /* 深灰色字體 */
+    -fx-font-weight: 500;
+}
+/*
+ * 輸入框樣式 (統一給 TextField 使用的 class)
+ */
+.text-field-default {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #cccccc;
+    -fx-border-radius: 5px;
+    -fx-border-width: 1px;
+    -fx-font-size: 12pt;
+    -fx-padding: 5px;
+}
+.text-field-default:focused {
+    -fx-border-color: #1e88e5; /* 獲取焦點時邊框變藍色 */
+}
+/*
+ * 按鈕樣式 (#calcButton 是 ID)
+ */
+#calcButton {
+    -fx-background-color: #4caf50; /* 綠色背景 */
+    -fx-text-fill: white; /* 白色字體 */
+    -fx-font-size: 14pt;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+    -fx-cursor: hand; /* 鼠標變成手型 */
+}
+#calcButton:hover {
+    -fx-background-color: #66bb6a; /* 懸停時顏色變淺 */
+}
+/*
+ * 結果文字樣式 (預設/正常結果)
+ */
+#resultText {
+    -fx-font-size: 14pt;
+    -fx-font-weight: bold;
+    -fx-text-alignment: center;
+    -fx-fill: #1e88e5; /* 預設為藍色 */
+    -fx-padding: 10px 0 0 0;
+}
+/*
+ * 結果文字樣式 (計算成功 - class)
+ * 寫成 #resultText.result-normal，才能蓋過上面 #resultText 的藍色
+ */
+#resultText.result-normal {
+    -fx-fill: #2e7d32; /* 成功時使用深綠色 */
+}
+/*
+ * 結果文字樣式 (錯誤訊息 - class)
+ */
+#resultText.result-error {
+    -fx-fill: #d32f2f; /* 錯誤時使用紅色 */
+}

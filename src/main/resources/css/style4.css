@@ -1,0 +1,96 @@
+/* 整個視窗 */
+.root {
+    -fx-font-family: "Microsoft JhengHei", "Arial", sans-serif;
+    -fx-font-size: 14px;
+    -fx-background-color: #eef2f6;
+}
+/* 標題列 */
+#header {
+    -fx-background-color: linear-gradient(to right, #0f4c81, #1c7ca6);
+    -fx-padding: 16px 22px 16px 22px;
+}
+#titleLabel {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+#subtitleLabel {
+    -fx-text-fill: #d6e8f5;
+}
+/* 白色卡片 (左邊輸入區、右邊結果區) */
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 10px;
+    -fx-padding: 18px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.12), 10, 0, 0, 3);
+}
+.card-title {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f4c81;
+}
+/* 按鈕 */
+#calcButton {
+    -fx-background-color: #0f4c81;
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-padding: 9px;
+    -fx-background-radius: 6px;
+    -fx-cursor: hand;
+}
+#calcButton:hover {
+    -fx-background-color: #1c7ca6;
+}
+#clearButton {
+    -fx-background-color: white;
+    -fx-text-fill: #0f4c81;
+    -fx-border-color: #0f4c81;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-padding: 7px;
+    -fx-cursor: hand;
+}
+/* 結果 */
+#bmiLabel {
+    -fx-font-size: 48px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f4c81;
+}
+#levelLabel {
+    -fx-background-color: #90a4ae;
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-padding: 6px 16px 6px 16px;
+    -fx-background-radius: 16px;
+}
+/* 四種體重等級的顏色 */
+#levelLabel.level-thin {
+    -fx-background-color: #0277bd;
+}
+#levelLabel.level-normal {
+    -fx-background-color: #2e7d32;
+}
+#levelLabel.level-over {
+    -fx-background-color: #c75b00;
+}
+#levelLabel.level-obese {
+    -fx-background-color: #c62828;
+}
+#noteLabel {
+    -fx-font-size: 12px;
+    -fx-text-fill: #666666;
+}
+/* 提示視窗 */
+.dialog-pane {
+    -fx-background-color: white;
+}
+.dialog-pane .header-panel {
+    -fx-background-color: #e3eef7;
+}
+.dialog-pane .header-panel .label {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f4c81;
+}
