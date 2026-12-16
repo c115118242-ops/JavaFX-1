@@ -21,7 +21,7 @@
 │       │           └── AppBMI4.java
 │       └── resources/
 │           └── css/
-│               └── style.css        # 選用：若存在會自動載入
+│               └── style.css
 ├── .gitignore
 ├── LICENSE
 └── README.md
