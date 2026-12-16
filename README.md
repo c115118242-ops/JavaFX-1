@@ -18,7 +18,7 @@
 │       ├── java/
 │       │   └── nkustmis/
 │       │       └── javafxbmi/
-│       │           └── AppNumberGame.java
+│       │           └── AppBMI4.java
 │       └── resources/
 │           └── css/
 │               └── style.css        # 選用：若存在會自動載入
